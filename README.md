@@ -1,6 +1,6 @@
 
 Name: Sai Pranavi<br>
-#Reflection <br>
+# Reflection <br>
 # Applied AI Solutions for Business and Technology
 
 This repository contains my Google Colab coursework projects exploring machine learning, deep learning, and natural language processing techniques for business and technology applications.
